@@ -24,13 +24,13 @@ export default function App() {
         <Header onOpenMenu={() => setMenuOpen(true)} />
         <main className="flex-1">
           <Hero />
-          <ConsultationCta />
-          <Zones />
-          <GymTour />
-          <Membership />
-          <Trainer />
-          <TransformationShowcase />
-          <Contact />
+<ConsultationCta />
+<Zones />
+<Membership />
+<Trainer />
+<TransformationShowcase />
+<GymTour />
+<Contact />
         </main>
         <Footer />
         <MobileConsultationBar />
